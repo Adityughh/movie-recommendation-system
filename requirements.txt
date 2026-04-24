@@ -1,0 +1,7 @@
+scikit-surprise>=1.1
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+fastapi>=0.111
+uvicorn>=0.29
+matplotlib>=3.8
